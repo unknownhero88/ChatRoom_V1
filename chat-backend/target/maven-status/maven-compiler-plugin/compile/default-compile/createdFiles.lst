@@ -1,0 +1,5 @@
+chatroom\ChatMessage.class
+chatroom\WebSocketConfig.class
+chatroom\Application.class
+chatroom\ChatController.class
+chatroom\HealthController.class
